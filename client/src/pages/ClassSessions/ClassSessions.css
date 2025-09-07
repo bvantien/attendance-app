@@ -1,0 +1,45 @@
+.class-sessions-page {
+  background: #fff;
+  padding: 20px;
+  box-shadow: 0px 1px 8px rgba(0, 0, 0, 0.04);
+}
+
+.class-sessions-page h2 {
+  margin-bottom: 10px;
+  font-size: 24px;
+}
+
+.class-sessions-page select {
+  margin-bottom: 20px;
+  width: 300px;
+}
+
+.edit-button,
+.delete-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  background: transparent;
+}
+
+.edit-button {
+  color: #ffc107;
+}
+
+.delete-button {
+  color: #dc3545;
+}
+
+.attendance-button {
+  color: #fff;
+  background: #2563eb;
+  font-size: 14px;
+  padding: 10px 10px;
+  border-radius: 4px;
+}
+
+.attendance-button:hover {
+  background: #1d4ed8;
+}

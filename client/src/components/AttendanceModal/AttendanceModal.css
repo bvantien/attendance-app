@@ -1,0 +1,162 @@
+.am-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.am-container {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 1400px;
+}
+
+.am-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.am-header h2 {
+  margin-bottom: 0;
+  font-size: 20px;
+}
+
+.am-header span {
+  color: #fff;
+  background: rgb(44, 44, 44);
+  border-radius: 50px;
+  padding: 8px 16px;
+}
+
+.am-content {
+  display: grid;
+  grid-template-columns: 2fr 2fr 1fr;
+  gap: 20px;
+}
+
+.am-content-group > div:first-child {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.am-content-group > div:first-child input {
+  width: 300px;
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.am-content-group div:last-child {
+  overflow-y: auto;
+  max-height: 280px;
+}
+
+.am-content-group div:last-child::-webkit-scrollbar {
+  display: none;
+}
+
+.am-content-group div:last-child table thead {
+  position: sticky;
+  top: 0;
+}
+
+.am-content-group:last-child {
+  display: grid;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+
+.am-content-group:last-child label {
+  text-align: center;
+  font-weight: bold;
+}
+
+.ontime-button {
+  color: #84d65a;
+  background: transparent;
+}
+
+.late-button {
+  color: #f7c752;
+  background: transparent;
+}
+
+.absent-button {
+  color: #ef665b;
+  background: transparent;
+}
+
+.ontime-button svg,
+.late-button svg,
+.absent-button svg {
+  display: block;
+}
+
+.ontime-tag {
+  background: #edfbd8;
+  border: 1px solid #84d65a;
+  color: #2b641e;
+  border-radius: 4px;
+  padding: 5px;
+}
+
+.late-tag {
+  background: #fef7d1;
+  border: 1px solid #f7c752;
+  color: #755118;
+  border-radius: 4px;
+  padding: 5px;
+}
+
+.absent-tag {
+  background: #fce8db;
+  border: 1px solid #ef665b;
+  color: #71192f;
+  border-radius: 4px;
+  padding: 5px;
+}
+
+.remove-button {
+  background: transparent;
+}
+
+.remove-button svg {
+  display: block;
+}
+
+.qr-button {
+  color: #fff;
+  background: #2563eb;
+  font-size: 14px;
+  padding: 10px 10px;
+  border-radius: 4px;
+}
+
+.qr-button:hover {
+  background: #1d4ed8;
+}
+
+.am-control-buttons {
+  text-align: right;
+  margin-top: 20px;
+}
+
+.am-control-buttons button {
+  font-size: 14px;
+  padding: 8px 16px;
+  border-radius: 4px;
+  background-color: #f3f3f3;
+}

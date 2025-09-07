@@ -1,0 +1,10 @@
+.event-management-page {
+  background: #fff;
+  padding: 20px;
+  box-shadow: 0px 1px 8px rgba(0, 0, 0, 0.04);
+}
+
+.event-management-page h2 {
+  margin-bottom: 10px;
+  font-size: 24px;
+}

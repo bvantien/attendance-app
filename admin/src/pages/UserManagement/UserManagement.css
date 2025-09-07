@@ -1,0 +1,20 @@
+.user-management-page {
+  background: #fff;
+  padding: 20px;
+  box-shadow: 0px 1px 8px rgba(0, 0, 0, 0.04);
+}
+
+.user-management-page h2 {
+  margin-bottom: 10px;
+  font-size: 24px;
+}
+
+.toggle-button {
+  width: 20px;
+  height: 20px;
+  background: transparent;
+}
+
+.toggle-button svg {
+  display: block;
+}

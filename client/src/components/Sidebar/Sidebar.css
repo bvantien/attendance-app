@@ -1,0 +1,66 @@
+.sidebar {
+  width: 300px;
+  height: 100vh;
+  color: #fff;
+  background: #212121;
+  padding: 20px;
+}
+
+.sidebar-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #fff;
+}
+
+.sidebar-user svg {
+  width: 32px;
+  height: 32px;
+}
+
+.sidebar-user-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-user-name {
+  font-weight: bold;
+}
+
+.sidebar-user-email {
+  font-size: 0.9em;
+  color: #888;
+}
+
+.sidebar ul li a,
+.sidebar ul li div {
+  display: flex;
+  align-items: center;
+  padding: 10px 5px;
+  gap: 5px;
+  border-radius: 10px;
+  transition: background 200ms ease-in-out;
+  line-height: 24px;
+}
+
+.sidebar ul li div {
+  cursor: pointer;
+}
+
+.sidebar ul li a svg,
+.sidebar ul li div svg {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+
+.sidebar ul li a:hover,
+.sidebar ul li div:hover {
+  background: #ffffff1a;
+}
+
+.sidebar ul li a.active {
+  background: #ffffff1a;
+}

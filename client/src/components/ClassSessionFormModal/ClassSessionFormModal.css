@@ -1,0 +1,78 @@
+.csfm-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.csfm-container {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 350px;
+}
+
+.csfm-container h2 {
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+.csfm-form {
+  display: grid;
+  gap: 20px;
+}
+
+.csfm-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.csfm-form-group div label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.csfm-form-group div input,
+select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.csfm-control-buttons {
+  text-align: right;
+}
+
+.csfm-control-buttons button {
+  font-size: 14px;
+  padding: 8px 16px;
+  border-radius: 4px;
+}
+
+.csfm-control-buttons button:first-child {
+  background-color: #f3f3f3;
+  margin-right: 10px;
+}
+
+.csfm-control-buttons button:last-child {
+  color: white;
+  background: #2563eb;
+}
+
+.csfm-control-buttons button:last-child:hover {
+  background: #1d4ed8;
+}
+
+.csfm-control-buttons button:last-child:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}

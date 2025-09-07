@@ -1,0 +1,136 @@
+.efm-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.efm-container {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 1000px;
+}
+
+.efm-container h2 {
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+.efm-form {
+  display: grid;
+  gap: 20px;
+}
+
+.efm-form-group {
+  display: flex;
+  gap: 20px;
+}
+
+.efm-form-group:first-child div label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.efm-form-group:first-child div input,
+select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.efm-form-group:first-child div:first-child input {
+  width: 150px;
+}
+
+.efm-form-group:first-child div:nth-child(2) input {
+  width: 300px;
+}
+
+.efm-form-group:first-child div:nth-child(3) select {
+  width: 250px;
+}
+
+.efm-form-group:nth-child(2) div {
+  flex: 1;
+}
+
+.efm-form-group:nth-child(2) div div:first-child {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.efm-form-group:nth-child(2) div div:first-child input {
+  width: 300px;
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.efm-form-group:nth-child(2) div div:last-child {
+  overflow-y: auto;
+  max-height: 200px;
+}
+
+.efm-form-group:nth-child(2) div div:last-child::-webkit-scrollbar {
+  display: none;
+}
+
+.efm-form-group:nth-child(2) div div:last-child table thead {
+  position: sticky;
+  top: 0;
+}
+
+.add-button {
+  color: #198754;
+  background: transparent;
+}
+
+.remove-button {
+  color: #dc3545;
+  background: transparent;
+}
+
+.add-button svg,
+.remove-button svg {
+  display: block;
+}
+
+.efm-control-buttons {
+  text-align: right;
+}
+
+.efm-control-buttons button,
+.efm-control-buttons button {
+  font-size: 14px;
+  padding: 8px 16px;
+  border-radius: 4px;
+}
+
+.efm-control-buttons button:first-child {
+  background-color: #f3f3f3;
+  margin-right: 10px;
+}
+
+.efm-control-buttons button:last-child {
+  color: white;
+  background: #2563eb;
+}
+
+.efm-control-buttons button:last-child:hover {
+  background: #1d4ed8;
+}
+
+.efm-control-buttons button:last-child:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}

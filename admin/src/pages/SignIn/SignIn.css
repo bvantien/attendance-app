@@ -1,0 +1,48 @@
+.sign-in-page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.sign-in-page form {
+  width: 350px;
+  background: #fff;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 1px 8px rgba(0, 0, 0, 0.04);
+}
+
+.sign-in-page form div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.sign-in-page form div label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.sign-in-page form div input {
+  width: 100%;
+  padding: 10px 15px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.sign-in-page form button {
+  color: #fff;
+  background: #212121;
+  font-size: 14px;
+  padding: 10px;
+  border-radius: 4px;
+  box-shadow: 0px 0px 3px rgba(0, 0, 0, 0.084), 0px 2px 3px rgba(0, 0, 0, 0.168);
+}
+
+.sign-in-page form button:hover {
+  background: #313131;
+}
